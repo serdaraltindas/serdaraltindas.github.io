@@ -1,0 +1,7 @@
+:root{--table:#cfc5f2;--ink:#1b1638;--paper:#fcf7e9;--soft:#4b4370;--red:#b80f36}
+@media(prefers-color-scheme:dark){:root{--table:#18123a}}
+*{box-sizing:border-box}body{margin:0;background:var(--table);color:var(--ink);font:17px/1.6 -apple-system,system-ui,sans-serif;padding:28px 16px}
+main{max-width:720px;margin:auto;background:var(--paper);padding:clamp(22px,5vw,52px);clip-path:polygon(0 6px,100% 0,calc(100% - 5px) calc(100% - 4px),4px 100%)}
+header{display:flex;gap:18px;align-items:center;margin-bottom:26px}header img{width:84px;border-radius:19px}header p{margin:0;color:var(--soft)}
+h1,h2{font-family:"Bodoni 72","Bodoni MT",Didot,Georgia,serif;line-height:1.1;margin:0}h1{font-size:clamp(34px,7vw,52px)}h2{font-size:27px;margin:32px 0 6px}
+a{color:var(--red)}ul{padding-left:20px}footer{margin-top:36px;border-top:1.5px solid var(--ink);padding-top:14px}
